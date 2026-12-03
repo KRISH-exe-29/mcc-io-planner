@@ -2,7 +2,7 @@
 
 # ⚡ Feeder & I/O Planner
 
-### Bühler Automation Suite
+### Industrial Automation Suite
 
 **Turn an equipment list into an MCC feeder schedule, junction-box mapping and PLC I/O card count in seconds, entirely in your browser.**
 
@@ -30,7 +30,7 @@ On a milling or processing plant project, the electrical team gets a long equipm
 - Which junction box is each item wired to?
 - How many PLC I/O cards should be ordered, spare included?
 
-This tool started as an internal Streamlit script for Bühler automation projects. It has been rebuilt as a fast, polished web app that anyone can open in a browser, with no Python install and no server.
+This tool started as an internal Streamlit script for industrial automation projects. It has been rebuilt as a fast, polished web app that anyone can open in a browser, with no Python install and no server.
 
 ## ✨ Features
 
@@ -106,8 +106,8 @@ flowchart LR
 ## 🚀 Getting started
 
 ```bash
-git clone https://github.com/KRISH-exe-29/buhler-automation-app-.git
-cd buhler-automation-app-
+git clone https://github.com/KRISH-exe-29/mcc-io-planner.git
+cd mcc-io-planner
 npm install
 npm run dev        # → http://localhost:3000
 ```
@@ -150,6 +150,6 @@ src/
 
 Built by **[Krishna Raju](https://github.com/KRISH-exe-29)** · Deployed on **[Vercel](https://buhler-feeder-planner.vercel.app)**
 
-<sub>Independent engineering tool built for Bühler automation projects. Not affiliated with or endorsed by Bühler AG.</sub>
+<sub>Independent engineering tool built for industrial automation projects.</sub>
 
 </div>
